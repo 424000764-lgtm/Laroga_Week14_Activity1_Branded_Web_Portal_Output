@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block title %}Home{% endblock %}
+{% block content %}
+  <section class="hero card">
+    <h1>Welcome to CLINICQ</h1>
+    <p class="lead">Book clinic appointments and keep patient records in one simple, secure portal.</p>
+    <a class="button" href="{% url 'services' %}">See our services</a>
+  </section>
+{% endblock %}

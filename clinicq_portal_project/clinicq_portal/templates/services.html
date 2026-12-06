@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block title %}Services{% endblock %}
+{% block content %}
+  <h1>Our Services</h1>
+  <div class="grid">
+    {% for service in services %}
+      <article class="card">
+        <h2>{{ service.name }}</h2>
+        <p>{{ service.text }}</p>
+      </article>
+    {% endfor %}
+  </div>
+{% endblock %}
